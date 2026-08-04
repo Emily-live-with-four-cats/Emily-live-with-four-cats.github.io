@@ -1,3 +1,13 @@
+---
+title: Young Sheldon S01 notes
+date: 2026-08-04 16:02:35
+categories: [愿学焉]
+description: 贡献者：Chen Li 
+tags: 
+ - 英语学习
+ - 影视
+---
+
 # S1:E22
 ## Vocabulary
 - burp: 打嗝，to allow air from the stomach to come out through the mouth in a noisy way
@@ -34,7 +44,6 @@
 - **“see some sights”** 是一个非常常见、固定、轻松的英语表达。# **去观光、看看名胜、到处逛逛**
 - **at your own peril** > **你要是这么做，后果自负。危险由你自己承担。**
 - **you’re gettin’ on in years”**（**你年纪大了。** - **get on in years**- ＝ to become older（变老）
-
 # S1:E21
 ## Vocabulary
 - gauge: 测量， 计算，测算，判定，测量仪器，胎压计，轨距，厚度，直径，内距，口径
@@ -766,6 +775,7 @@
 - **make bail**：**bail** = 保释金 **make bail** = **（设法）付掉保释金 / 办到保释**
 - **keel over**: **突然倒下、晕倒、摔倒**
 - Sheldon, what's on a person's face is not always what's in their heart. Will this changes everything. How do you know who to trust? You don't. That's what makes life interesting.
+
 # S1:E2
 ## Vocabulary
 - **solitude**:  **独处；独居；一种主动选择的、平静的、愉悦的孤独。**
@@ -806,6 +816,7 @@
 - **When the going gets tough, America provides**:  **当困难来临，美国人就会挺身而出**
 - **put a good spin on something**:  **把坏事说得好听一点；给事情包装一下；美化一下；换个积极/有利的说法**
 - **I’m on the can**:  **我正在上厕所**
+
 # S1:E1
 ## Vocabulary
 - **hobo**: a homeless person who lives by asking for money or food.
